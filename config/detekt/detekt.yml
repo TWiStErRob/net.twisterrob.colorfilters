@@ -59,6 +59,13 @@ complexity:
     active: false
 
 
+standard-library:
+
+  MultilineRawStringIndentation:
+    # Indentation uses tabs, so one indentation unit is one character.
+    indentSize: 1
+
+
 style: 
 
   ClassOrdering:
@@ -71,10 +78,6 @@ style:
 
   MaxLineLength:
     excludeCommentStatements: true
-
-  MultilineRawStringIndentation:
-    # Indentation uses tabs, so one indentation unit is one character.
-    indentSize: 1
 
   UnnecessaryFullyQualifiedName:
     # Qualified names disambiguate Android resources and occasional platform references locally.
